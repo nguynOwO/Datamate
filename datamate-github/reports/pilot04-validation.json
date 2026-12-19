@@ -1,0 +1,116 @@
+{
+  "scorer": "local approximation, not official",
+  "overall": {
+    "N": 475,
+    "correct": 232,
+    "wrong": 0,
+    "abstain": 243,
+    "PA": 0.488421,
+    "coverage": 0.488421,
+    "answered_accuracy": 1.0
+  },
+  "by_business": {
+    "biz_128": {
+      "N": 118,
+      "correct": 45,
+      "wrong": 0,
+      "abstain": 73,
+      "PA": 0.381356,
+      "coverage": 0.381356,
+      "answered_accuracy": 1.0
+    },
+    "biz_125": {
+      "N": 40,
+      "correct": 20,
+      "wrong": 0,
+      "abstain": 20,
+      "PA": 0.5,
+      "coverage": 0.5,
+      "answered_accuracy": 1.0
+    },
+    "biz_116": {
+      "N": 118,
+      "correct": 51,
+      "wrong": 0,
+      "abstain": 67,
+      "PA": 0.432203,
+      "coverage": 0.432203,
+      "answered_accuracy": 1.0
+    },
+    "biz_102": {
+      "N": 119,
+      "correct": 71,
+      "wrong": 0,
+      "abstain": 48,
+      "PA": 0.596639,
+      "coverage": 0.596639,
+      "answered_accuracy": 1.0
+    },
+    "biz_101": {
+      "N": 40,
+      "correct": 20,
+      "wrong": 0,
+      "abstain": 20,
+      "PA": 0.5,
+      "coverage": 0.5,
+      "answered_accuracy": 1.0
+    },
+    "biz_107": {
+      "N": 40,
+      "correct": 25,
+      "wrong": 0,
+      "abstain": 15,
+      "PA": 0.625,
+      "coverage": 0.625,
+      "answered_accuracy": 1.0
+    }
+  },
+  "by_type": {
+    "number": {
+      "N": 351,
+      "correct": 145,
+      "wrong": 0,
+      "abstain": 206,
+      "PA": 0.413105,
+      "coverage": 0.413105,
+      "answered_accuracy": 1.0
+    },
+    "string": {
+      "N": 9,
+      "correct": 9,
+      "wrong": 0,
+      "abstain": 0,
+      "PA": 1.0,
+      "coverage": 1.0,
+      "answered_accuracy": 1.0
+    },
+    "list": {
+      "N": 25,
+      "correct": 22,
+      "wrong": 0,
+      "abstain": 3,
+      "PA": 0.88,
+      "coverage": 0.88,
+      "answered_accuracy": 1.0
+    },
+    "date": {
+      "N": 26,
+      "correct": 23,
+      "wrong": 0,
+      "abstain": 3,
+      "PA": 0.884615,
+      "coverage": 0.884615,
+      "answered_accuracy": 1.0
+    },
+    "percent": {
+      "N": 64,
+      "correct": 33,
+      "wrong": 0,
+      "abstain": 31,
+      "PA": 0.515625,
+      "coverage": 0.515625,
+      "answered_accuracy": 1.0
+    }
+  },
+  "errors": []
+}

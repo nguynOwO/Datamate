@@ -1,0 +1,27 @@
+{
+  "partition": "development",
+  "before": {
+    "N": 2525,
+    "correct": 861,
+    "wrong": 0,
+    "abstain": 1664,
+    "PA": 0.34099,
+    "coverage": 0.34099,
+    "answered_accuracy": 1.0
+  },
+  "after": {
+    "N": 2525,
+    "correct": 929,
+    "wrong": 0,
+    "abstain": 1596,
+    "PA": 0.367921,
+    "coverage": 0.367921,
+    "answered_accuracy": 1.0
+  },
+  "score_transitions": {
+    "0 -> 0": 1596,
+    "1 -> 1": 861,
+    "0 -> 1": 68
+  },
+  "regression_ids": []
+}

@@ -1,0 +1,53 @@
+{
+  "recorded_date": "2026-10-29",
+  "partition": "development",
+  "questions": 2525,
+  "kaggle_run": {
+    "version": "0.3.0",
+    "questions": 2525,
+    "outputs": {
+      "number": 410,
+      "abstain": 1664,
+      "percent": 229,
+      "list": 71,
+      "unanswerable": 10,
+      "string": 56,
+      "date": 85
+    },
+    "elapsed_seconds": 288.093
+  },
+  "score": {
+    "N": 2525,
+    "correct": 861,
+    "wrong": 0,
+    "abstain": 1664,
+    "PA": 0.34099,
+    "coverage": 0.34099,
+    "answered_accuracy": 1.0
+  },
+  "matches_local_overall_and_by_business": true,
+  "gpu_smoke": {
+    "raw": "{\n  \"metric\": \"revenue\",\n  \"start\": \"2026-03-01\",\n  \"end\": \"2026-03-04\",\n  \"type\": \"sum\"\n}",
+    "elapsed_including_load": 72.99698873600028,
+    "cuda": "12.8",
+    "packages": {
+      "torch": "2.11.0+cu128",
+      "transformers": "4.57.6",
+      "accelerate": "1.14.0",
+      "bitsandbytes": "0.50.2"
+    },
+    "note": "Smoke test only; not a submission or PA evaluation.",
+    "parsed_json": {
+      "metric": "revenue",
+      "start": "2026-03-01",
+      "end": "2026-03-04",
+      "type": "sum"
+    }
+  },
+  "new_experiment": {
+    "test_count": 41,
+    "gpu_end_to_end_run": false,
+    "baseline_version_unchanged": "0.3.0",
+    "default_candidate_limit": 64
+  }
+}

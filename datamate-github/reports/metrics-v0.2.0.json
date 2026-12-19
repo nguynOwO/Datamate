@@ -1,0 +1,513 @@
+{
+  "development": {
+    "scorer": "local approximation, not official",
+    "overall": {
+      "N": 2525,
+      "correct": 672,
+      "wrong": 0,
+      "abstain": 1853,
+      "PA": 0.266139,
+      "coverage": 0.266139,
+      "answered_accuracy": 1.0
+    },
+    "by_business": {
+      "biz_124": {
+        "N": 118,
+        "correct": 11,
+        "wrong": 0,
+        "abstain": 107,
+        "PA": 0.09322,
+        "coverage": 0.09322,
+        "answered_accuracy": 1.0
+      },
+      "biz_120": {
+        "N": 118,
+        "correct": 27,
+        "wrong": 0,
+        "abstain": 91,
+        "PA": 0.228814,
+        "coverage": 0.228814,
+        "answered_accuracy": 1.0
+      },
+      "biz_105": {
+        "N": 119,
+        "correct": 26,
+        "wrong": 0,
+        "abstain": 93,
+        "PA": 0.218487,
+        "coverage": 0.218487,
+        "answered_accuracy": 1.0
+      },
+      "biz_112": {
+        "N": 118,
+        "correct": 25,
+        "wrong": 0,
+        "abstain": 93,
+        "PA": 0.211864,
+        "coverage": 0.211864,
+        "answered_accuracy": 1.0
+      },
+      "biz_119": {
+        "N": 118,
+        "correct": 28,
+        "wrong": 0,
+        "abstain": 90,
+        "PA": 0.237288,
+        "coverage": 0.237288,
+        "answered_accuracy": 1.0
+      },
+      "biz_117": {
+        "N": 118,
+        "correct": 24,
+        "wrong": 0,
+        "abstain": 94,
+        "PA": 0.20339,
+        "coverage": 0.20339,
+        "answered_accuracy": 1.0
+      },
+      "biz_109": {
+        "N": 118,
+        "correct": 14,
+        "wrong": 0,
+        "abstain": 104,
+        "PA": 0.118644,
+        "coverage": 0.118644,
+        "answered_accuracy": 1.0
+      },
+      "biz_121": {
+        "N": 118,
+        "correct": 20,
+        "wrong": 0,
+        "abstain": 98,
+        "PA": 0.169492,
+        "coverage": 0.169492,
+        "answered_accuracy": 1.0
+      },
+      "biz_106": {
+        "N": 119,
+        "correct": 14,
+        "wrong": 0,
+        "abstain": 105,
+        "PA": 0.117647,
+        "coverage": 0.117647,
+        "answered_accuracy": 1.0
+      },
+      "biz_114": {
+        "N": 40,
+        "correct": 20,
+        "wrong": 0,
+        "abstain": 20,
+        "PA": 0.5,
+        "coverage": 0.5,
+        "answered_accuracy": 1.0
+      },
+      "biz_104": {
+        "N": 119,
+        "correct": 53,
+        "wrong": 0,
+        "abstain": 66,
+        "PA": 0.445378,
+        "coverage": 0.445378,
+        "answered_accuracy": 1.0
+      },
+      "biz_118": {
+        "N": 118,
+        "correct": 22,
+        "wrong": 0,
+        "abstain": 96,
+        "PA": 0.186441,
+        "coverage": 0.186441,
+        "answered_accuracy": 1.0
+      },
+      "biz_111": {
+        "N": 118,
+        "correct": 36,
+        "wrong": 0,
+        "abstain": 82,
+        "PA": 0.305085,
+        "coverage": 0.305085,
+        "answered_accuracy": 1.0
+      },
+      "biz_130": {
+        "N": 118,
+        "correct": 37,
+        "wrong": 0,
+        "abstain": 81,
+        "PA": 0.313559,
+        "coverage": 0.313559,
+        "answered_accuracy": 1.0
+      },
+      "biz_103": {
+        "N": 119,
+        "correct": 43,
+        "wrong": 0,
+        "abstain": 76,
+        "PA": 0.361345,
+        "coverage": 0.361345,
+        "answered_accuracy": 1.0
+      },
+      "biz_127": {
+        "N": 118,
+        "correct": 43,
+        "wrong": 0,
+        "abstain": 75,
+        "PA": 0.364407,
+        "coverage": 0.364407,
+        "answered_accuracy": 1.0
+      },
+      "biz_115": {
+        "N": 118,
+        "correct": 52,
+        "wrong": 0,
+        "abstain": 66,
+        "PA": 0.440678,
+        "coverage": 0.440678,
+        "answered_accuracy": 1.0
+      },
+      "biz_108": {
+        "N": 119,
+        "correct": 34,
+        "wrong": 0,
+        "abstain": 85,
+        "PA": 0.285714,
+        "coverage": 0.285714,
+        "answered_accuracy": 1.0
+      },
+      "biz_113": {
+        "N": 40,
+        "correct": 16,
+        "wrong": 0,
+        "abstain": 24,
+        "PA": 0.4,
+        "coverage": 0.4,
+        "answered_accuracy": 1.0
+      },
+      "biz_110": {
+        "N": 40,
+        "correct": 25,
+        "wrong": 0,
+        "abstain": 15,
+        "PA": 0.625,
+        "coverage": 0.625,
+        "answered_accuracy": 1.0
+      },
+      "biz_122": {
+        "N": 118,
+        "correct": 26,
+        "wrong": 0,
+        "abstain": 92,
+        "PA": 0.220339,
+        "coverage": 0.220339,
+        "answered_accuracy": 1.0
+      },
+      "biz_129": {
+        "N": 118,
+        "correct": 38,
+        "wrong": 0,
+        "abstain": 80,
+        "PA": 0.322034,
+        "coverage": 0.322034,
+        "answered_accuracy": 1.0
+      },
+      "biz_123": {
+        "N": 118,
+        "correct": 14,
+        "wrong": 0,
+        "abstain": 104,
+        "PA": 0.118644,
+        "coverage": 0.118644,
+        "answered_accuracy": 1.0
+      },
+      "biz_126": {
+        "N": 40,
+        "correct": 24,
+        "wrong": 0,
+        "abstain": 16,
+        "PA": 0.6,
+        "coverage": 0.6,
+        "answered_accuracy": 1.0
+      }
+    },
+    "by_type": {
+      "number": {
+        "N": 1533,
+        "correct": 397,
+        "wrong": 0,
+        "abstain": 1136,
+        "PA": 0.258969,
+        "coverage": 0.258969,
+        "answered_accuracy": 1.0
+      },
+      "percent": {
+        "N": 514,
+        "correct": 184,
+        "wrong": 0,
+        "abstain": 330,
+        "PA": 0.357977,
+        "coverage": 0.357977,
+        "answered_accuracy": 1.0
+      },
+      "string": {
+        "N": 79,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 79,
+        "PA": 0.0,
+        "coverage": 0.0,
+        "answered_accuracy": null
+      },
+      "list": {
+        "N": 168,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 168,
+        "PA": 0.0,
+        "coverage": 0.0,
+        "answered_accuracy": null
+      },
+      "unanswerable": {
+        "N": 70,
+        "correct": 6,
+        "wrong": 0,
+        "abstain": 64,
+        "PA": 0.085714,
+        "coverage": 0.085714,
+        "answered_accuracy": 1.0
+      },
+      "date": {
+        "N": 119,
+        "correct": 85,
+        "wrong": 0,
+        "abstain": 34,
+        "PA": 0.714286,
+        "coverage": 0.714286,
+        "answered_accuracy": 1.0
+      },
+      "table": {
+        "N": 19,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 19,
+        "PA": 0.0,
+        "coverage": 0.0,
+        "answered_accuracy": null
+      },
+      "boolean": {
+        "N": 23,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 23,
+        "PA": 0.0,
+        "coverage": 0.0,
+        "answered_accuracy": null
+      }
+    },
+    "errors": []
+  },
+  "validation": {
+    "scorer": "local approximation, not official",
+    "overall": {
+      "N": 475,
+      "correct": 175,
+      "wrong": 0,
+      "abstain": 300,
+      "PA": 0.368421,
+      "coverage": 0.368421,
+      "answered_accuracy": 1.0
+    },
+    "by_business": {
+      "biz_128": {
+        "N": 118,
+        "correct": 37,
+        "wrong": 0,
+        "abstain": 81,
+        "PA": 0.313559,
+        "coverage": 0.313559,
+        "answered_accuracy": 1.0
+      },
+      "biz_125": {
+        "N": 40,
+        "correct": 15,
+        "wrong": 0,
+        "abstain": 25,
+        "PA": 0.375,
+        "coverage": 0.375,
+        "answered_accuracy": 1.0
+      },
+      "biz_116": {
+        "N": 118,
+        "correct": 36,
+        "wrong": 0,
+        "abstain": 82,
+        "PA": 0.305085,
+        "coverage": 0.305085,
+        "answered_accuracy": 1.0
+      },
+      "biz_102": {
+        "N": 119,
+        "correct": 55,
+        "wrong": 0,
+        "abstain": 64,
+        "PA": 0.462185,
+        "coverage": 0.462185,
+        "answered_accuracy": 1.0
+      },
+      "biz_101": {
+        "N": 40,
+        "correct": 16,
+        "wrong": 0,
+        "abstain": 24,
+        "PA": 0.4,
+        "coverage": 0.4,
+        "answered_accuracy": 1.0
+      },
+      "biz_107": {
+        "N": 40,
+        "correct": 16,
+        "wrong": 0,
+        "abstain": 24,
+        "PA": 0.4,
+        "coverage": 0.4,
+        "answered_accuracy": 1.0
+      }
+    },
+    "by_type": {
+      "number": {
+        "N": 351,
+        "correct": 123,
+        "wrong": 0,
+        "abstain": 228,
+        "PA": 0.350427,
+        "coverage": 0.350427,
+        "answered_accuracy": 1.0
+      },
+      "string": {
+        "N": 9,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 9,
+        "PA": 0.0,
+        "coverage": 0.0,
+        "answered_accuracy": null
+      },
+      "list": {
+        "N": 25,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 25,
+        "PA": 0.0,
+        "coverage": 0.0,
+        "answered_accuracy": null
+      },
+      "date": {
+        "N": 26,
+        "correct": 22,
+        "wrong": 0,
+        "abstain": 4,
+        "PA": 0.846154,
+        "coverage": 0.846154,
+        "answered_accuracy": 1.0
+      },
+      "percent": {
+        "N": 64,
+        "correct": 30,
+        "wrong": 0,
+        "abstain": 34,
+        "PA": 0.46875,
+        "coverage": 0.46875,
+        "answered_accuracy": 1.0
+      }
+    },
+    "errors": []
+  },
+  "version": "0.2.0",
+  "runs": [
+    {
+      "version": "0.2.0",
+      "questions": 2525,
+      "outputs": {
+        "number": 397,
+        "abstain": 1853,
+        "percent": 184,
+        "unanswerable": 6,
+        "date": 85
+      },
+      "elapsed_seconds": 292.097
+    },
+    {
+      "version": "0.2.0",
+      "questions": 475,
+      "outputs": {
+        "abstain": 300,
+        "number": 123,
+        "date": 22,
+        "percent": 30
+      },
+      "elapsed_seconds": 43.911
+    }
+  ],
+  "tests": {
+    "passed": 20,
+    "failed": 0
+  },
+  "by_metric": {
+    "revenue": {
+      "correct": 302
+    },
+    "cancel_count": {
+      "correct": 70
+    },
+    "no_plan": {
+      "abstain": 2153
+    },
+    "aov": {
+      "correct": 59
+    },
+    "revenue_growth": {
+      "correct": 100
+    },
+    "cancel_rate": {
+      "correct": 116
+    },
+    "order_count": {
+      "correct": 92
+    },
+    "peak_revenue_day": {
+      "correct": 108
+    }
+  },
+  "baseline_sha256": "c51f49470958c6fabd45b2ac950d4e773b47ccf88582c26759901524c030b481",
+  "environment": {
+    "inference": "CPU only; no cache",
+    "docker": "not built: CLI unavailable",
+    "models": []
+  },
+  "abstain_reasons": {
+    "unsupported_filter": 1392,
+    "unsupported_comparison_scope": 14,
+    "unsupported_time": 164,
+    "unsupported_metric": 583
+  },
+  "ingestion_errors": {},
+  "previous_version": {
+    "development": {
+      "N": 2525,
+      "correct": 488,
+      "wrong": 9,
+      "abstain": 2028,
+      "PA": 0.189703,
+      "coverage": 0.196832,
+      "answered_accuracy": 0.981891
+    },
+    "validation": {
+      "N": 475,
+      "correct": 138,
+      "wrong": 0,
+      "abstain": 337,
+      "PA": 0.290526,
+      "coverage": 0.290526,
+      "answered_accuracy": 1.0
+    }
+  },
+  "previous_errors_fixed": 9
+}

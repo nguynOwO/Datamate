@@ -1,0 +1,27 @@
+{
+  "partition": "validation",
+  "before": {
+    "N": 475,
+    "correct": 209,
+    "wrong": 0,
+    "abstain": 266,
+    "PA": 0.44,
+    "coverage": 0.44,
+    "answered_accuracy": 1.0
+  },
+  "after": {
+    "N": 475,
+    "correct": 232,
+    "wrong": 0,
+    "abstain": 243,
+    "PA": 0.488421,
+    "coverage": 0.488421,
+    "answered_accuracy": 1.0
+  },
+  "score_transitions": {
+    "0 -> 0": 243,
+    "1 -> 1": 209,
+    "0 -> 1": 23
+  },
+  "regression_ids": []
+}

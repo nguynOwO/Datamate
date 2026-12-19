@@ -1,0 +1,37 @@
+{
+  "counts": {
+    "seen": 2525,
+    "accepted": 750,
+    "unsupported": 1518,
+    "invalid_or_unsupported_plan": 205,
+    "execution_or_reference_rejected": 52,
+    "train_rows": 650,
+    "eval_rows": 100
+  },
+  "internal_eval_businesses": [
+    "biz_109",
+    "biz_118",
+    "biz_123",
+    "biz_129"
+  ],
+  "excluded_validation_businesses": [
+    "biz_101",
+    "biz_102",
+    "biz_107",
+    "biz_116",
+    "biz_125",
+    "biz_128"
+  ],
+  "metrics": {
+    "revenue": 228,
+    "cancel_count": 48,
+    "quantity": 45,
+    "aov": 69,
+    "cancel_rate": 66,
+    "order_count": 71,
+    "rank": 130,
+    "peak_revenue_day": 89,
+    "gross_profit": 4
+  },
+  "note": "Grammar-derived, execution-checked silver labels. Correct result is not proof of semantic correctness. No unsupported->abstain targets."
+}

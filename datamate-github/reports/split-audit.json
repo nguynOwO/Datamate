@@ -1,0 +1,40 @@
+{
+  "note": "Diagnostic on train labels; do not interpret as an independent test or use test labels.",
+  "partitions": {
+    "development": {
+      "businesses": 24,
+      "questions": 2525,
+      "types": {
+        "boolean": 23,
+        "date": 119,
+        "list": 168,
+        "number": 1533,
+        "percent": 514,
+        "string": 79,
+        "table": 19,
+        "unanswerable": 70
+      },
+      "missing_types": []
+    },
+    "validation": {
+      "businesses": 6,
+      "questions": 475,
+      "types": {
+        "boolean": 0,
+        "date": 26,
+        "list": 25,
+        "number": 351,
+        "percent": 64,
+        "string": 9,
+        "table": 0,
+        "unanswerable": 0
+      },
+      "missing_types": [
+        "boolean",
+        "table",
+        "unanswerable"
+      ]
+    }
+  },
+  "unassigned_businesses": []
+}
